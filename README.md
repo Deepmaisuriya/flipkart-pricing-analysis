@@ -9,6 +9,20 @@ Exploratory data analysis of 20,000 Flipkart products (2015-16 data).
 - Discounts cluster at 0-5% and around 50%.
 - Allure Auto is the brand with the most products (469).
 
+## Charts
+
+### Top 10 categories by product count
+![Top categories](charts/top_categories.png)
+
+### Average discount in top 10 categories
+![Average discount](charts/avg_discount.png)
+
+### Discount distribution
+![Discount distribution](charts/discount_distribution.png)
+
+### Top 10 brands
+![Top brands](charts/top_brands.png)
+
 ## Data cleaning
 - Converted rating columns to numbers.
 - Marked missing brands, fit types and colours in the brand column as "Unknown".
