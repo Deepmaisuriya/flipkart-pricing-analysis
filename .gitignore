@@ -1,0 +1,6 @@
+# Large data files stay on this computer
+data/
+
+# Temporary files created by Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
