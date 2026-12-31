@@ -35,7 +35,6 @@ Exploratory data analysis of 20,000 Flipkart products (2015-16 data).
 - The brand column may still contain wrong names.
 
 ## Dataset
-## Dataset
 Download `flipkart_com-ecommerce_sample.csv` from [Flipkart product sample from Kaggle](https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products) and place it inside a `data/` folder.
 
 ## How to run
